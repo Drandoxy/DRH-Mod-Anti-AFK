@@ -2,12 +2,12 @@
   "id": "anti_afk",
   "name": "Anti-AFK",
   "description": "Tap one available weapon per AFK appearance only while the current dungeon contains you and your friends.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": "Drandox",
   "api": "1.5.0",
   "entry": "Main",
   "uses": [
     "extends"
   ],
-  "drh": "18-21"
+  "drh": "18-22"
 }
